@@ -6,7 +6,7 @@ Projeto de Extensão Curricular do curso de Ciência da Computação da UniFil, 
 
 ## Jogar
 
-A versão Web está disponível em [lucasg103.github.io/MaxHealth-Game](https://lucasg103.github.io/MaxHealth-Game/), diretamente no navegador, sem instalação.
+A versão Web está disponível na [Game Store da Computação UniFil](https://gamestore.unifil.tech/games/maxhealth) e em [lucasg103.github.io/MaxHealth-Game](https://lucasg103.github.io/MaxHealth-Game/), diretamente no navegador, sem instalação.
 
 ## Sobre o jogo
 
@@ -68,7 +68,7 @@ Menu → Jogo → Fim de jogo → (Jogar novamente, Loja ou Menu). O menu també
 - **Engine:** Godot Engine 4.6 (2D, exportação HTML5/Web, sem threads)
 - **Arte:** LibreSprite (pixel art)
 - **Áudio:** BeepBox (trilha) e ferramentas gratuitas de edição (efeitos sonoros)
-- **Versionamento e publicação:** GitHub e GitHub Pages
+- **Versionamento e publicação:** GitHub, GitHub Pages e Game Store da Computação UniFil
 
 O projeto não possui orçamento e utiliza apenas ferramentas gratuitas. Também não depende de servidores externos, APIs ou banco de dados remoto.
 

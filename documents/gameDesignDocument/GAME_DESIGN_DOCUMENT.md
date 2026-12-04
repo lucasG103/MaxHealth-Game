@@ -12,7 +12,7 @@
 | Plataforma | Navegador (exportação HTML5/Web), sem instalação |
 | Dispositivo-alvo | PC/notebook com teclado (sem suporte mobile) |
 | Servidor / banco de dados / APIs | Não utiliza. Jogo 100% estático e client-side |
-| Publicação | GitHub Pages (repositório público) |
+| Publicação | GitHub Pages e Game Store da Computação UniFil (repositório público) |
 | Tema | Saúde e bem-estar (ODS 3 — ONU) |
 | Equipe | 4 integrantes (ver README) |
 

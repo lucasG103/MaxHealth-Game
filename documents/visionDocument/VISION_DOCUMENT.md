@@ -36,7 +36,7 @@ Os hábitos se tornam mecânica de jogo:
 | Jogo 2D, estático e client-side | Sem servidor, API, banco de dados ou autenticação; todos os arquivos locais |
 | Exportação HTML5, sem instalação | Build Web executado no navegador |
 | Mecânica cíclica e rejogável | Corrida infinita com recorde e progressão por moedas |
-| Publicação | GitHub Pages (repositório público) |
+| Publicação | GitHub Pages e Game Store da Computação UniFil (repositório público) |
 | Acesso livre | Gratuito, sem cadastro nem login |
 
 ## 6. Mecânicas Centrais
@@ -58,12 +58,13 @@ Os detalhes completos constam no [Game Design Document](../gameDesignDocument/GA
 - **Plataforma:** navegador (HTML5), sem instalação; exclusivo para PC com teclado.
 - **Infraestrutura:** nenhuma dependência de servidor, banco de dados ou serviço externo.
 - **Orçamento:** nenhum; utilização exclusiva de ferramentas gratuitas (Godot, LibreSprite, BeepBox e GitHub).
-- **Publicação:** GitHub Pages, conforme exigência da extensão.
+- **Publicação:** GitHub Pages, conforme exigência da extensão, e Game Store da Computação UniFil.
 - **Desempenho:** execução diretamente no navegador, sem instalação, em computadores comuns.
 
 ## 8. Entregas Finais
 
 - Jogo exportado para Web e hospedado no GitHub Pages, com link direto no portfólio.
+- Jogo publicado na Game Store da Computação UniFil.
 - Repositório público com código-fonte, assets, documentação e build.
 - Portfólio completo e atualizado, com documentação, vídeo e relatórios.
 - Relatório de impacto social.
